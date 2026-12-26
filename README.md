@@ -90,11 +90,10 @@ projetos, com menu mobile e interações em JavaScript.
 
 **SEGURANÇA · ESTUDO**
 
-### Verificador de Senhas
+### [Verificador de Senhas](https://github.com/Jamille-sc/Verificador-de-Senhas)
 
 Ferramenta de estudo que analisa a força de senhas direto no navegador,
 sem enviar nada para servidor — front-end a serviço da cibersegurança.
-*Publicação em breve.*
 
 `JavaScript` `Segurança` `Privacidade`
 
