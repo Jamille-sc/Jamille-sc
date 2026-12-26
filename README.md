@@ -3,7 +3,7 @@
 <img src="assets/banner.svg" alt="Jamille Santos — Segurança Cibernética e TI" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jamille-santos/)
-[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-0a2450?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jamille-sc/portfolio)
+[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-0a2450?style=for-the-badge&logo=github&logoColor=white)](https://jamille-sc.github.io/portfolio/)
 
 </div>
 
@@ -78,7 +78,7 @@ Graduação em Engenharia de Segurança Cibernética, formação full-stack de
 
 **PORTFÓLIO · WEB**
 
-### [Portfólio pessoal](https://github.com/Jamille-sc/portfolio)
+### [Portfólio pessoal](https://jamille-sc.github.io/portfolio/)
 
 Site pessoal responsivo apresentando minha trajetória, tecnologias e
 projetos, com menu mobile e interações em JavaScript.
